@@ -26,4 +26,3 @@ Chemistry & CS @ UW-Madison
 - [My Website](https://rupan.dev)
 - [Email](mailto:rupanpandyan@gmail.com)
 - [X](https://x.com/sunderapandyan)
-- [Instagram](https://www.instagram.com/rupan__s/)
